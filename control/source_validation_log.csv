@@ -1,0 +1,2 @@
+validation_id,source_id,source_name,raw_file_path,raw_file_sha256,source_url,report_date,extraction_date,extracted_by,reviewed_by,review_date,validation_status,source_validation_status,notes,approved_for_descriptive_claims,approved_claim_ids,approved_exhibit_ids
+VAL_FIXTURE_S001,S001,ICI Active and Index Investing,data/raw_public/fixtures/ici_active_index_monthly_fixture.csv,,https://www.ici.org,2025-01-31,2026-05-04,system,tester,2026-05-04,fixture_only,fixture_only,fixture testing record,false,,

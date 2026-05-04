@@ -1,0 +1,18 @@
+project_name: Passive Flows Sprint 1 Demo
+data_directories:
+  demo: data/demo
+  raw_public: data/raw_public
+  raw_vendor_exports: data/raw_vendor_exports
+  interim: data/interim
+  processed: data/processed
+output_directories:
+  tables: outputs/tables
+  manifests: outputs/manifests
+  run_logs: outputs/run_logs
+default_date_column: date
+default_source_id_column: source_id
+default_claim_id_column: claim_id
+run_log:
+  include_git_commit: true
+  warning_on_missing_git_commit: true
+demo_data: true

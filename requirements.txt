@@ -1,0 +1,7 @@
+# Optional dependencies for future real-data analysis
+pandas
+numpy
+pyyaml
+openpyxl
+matplotlib
+pytest

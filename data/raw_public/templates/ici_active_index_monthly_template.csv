@@ -1,0 +1,2 @@
+date,report_date,source_id,source_name,universe,asset_class,wrapper,strategy_classification,active_aum,passive_aum,active_net_flow,passive_net_flow,active_return,passive_return,denominator_label,classification_method,source_url,extraction_notes,validation_status,demo_data_flag
+2025-01-31,2025-01-31,S001,ICI Active and Index Investing,US,Equity,Mutual_Fund,active,,,,,,,fund_industry_total,manual_packet_mapping,PLACEHOLDER_URL,PLACEHOLDER_NOTES,pending_validation,false

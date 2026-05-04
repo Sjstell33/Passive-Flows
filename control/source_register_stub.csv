@@ -1,0 +1,14 @@
+source_id,source_name,source_type,hypothesis_supported,access_type,priority,validation_status,demo_allowed
+S001,ICI Active and Index Investing,public,H1-H2,manual_extract,high,not_extracted,false
+S002,ICI Investment Company Fact Book,public,H1-H2,manual_extract,high,not_extracted,false
+S003,Morningstar Direct / Morningstar Fund Flows,paid,H1-H2,vendor_export,high,pending_validation,false
+S004,Morningstar Active/Passive Barometer,public,H1-H2,manual_extract,medium,not_extracted,false
+S007,SEC DERA active ETF research,public,H1-H2,manual_extract,medium,not_extracted,false
+S009,SPIVA U.S. Scorecard,public,H1-H2,manual_extract,medium,not_extracted,false
+S019,SEC Form N-PORT,public,H1-H2,filing_extract,medium,pending_validation,false
+S020,SEC Form 13F,public,H1-H2,filing_extract,medium,pending_validation,false
+S021,Federal Reserve Z.1,public,H1-H2,manual_extract,medium,not_extracted,false
+S044,ETFGI active ETF / ETP reports,paid,H1-H2,vendor_report,medium,pending_validation,false
+DEMO_SYNTH_H1_H2,Synthetic H1-H2 demo dataset,synthetic,H1-H2,local,high,synthetic_only,true
+
+SYN001,Synthetic legacy demo source,synthetic,H1-H2,local,low,synthetic_only,true

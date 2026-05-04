@@ -1,0 +1,27 @@
+{
+  "project_name": "Passive Flows Sprint 1A Demo",
+  "data_directories": {
+    "demo": "data/demo",
+    "raw_public": "data/raw_public",
+    "raw_vendor_exports": "data/raw_vendor_exports",
+    "interim": "data/interim",
+    "processed": "data/processed"
+  },
+  "output_directories": {
+    "tables": "outputs/tables",
+    "manifests": "outputs/manifests",
+    "run_logs": "outputs/run_logs"
+  },
+  "default_date_column": "date",
+  "default_source_id_column": "source_id",
+  "default_claim_id_column": "claim_id",
+  "run_log": {
+    "include_git_commit": true,
+    "warning_on_missing_git_commit": true
+  },
+  "demo_data": true,
+  "claim_register_path": "control/claim_register_stub.csv",
+  "source_register_path": "control/source_register_stub.csv",
+  "exhibit_catalog_path": "control/exhibit_catalog_stub.csv",
+  "source_validation_log_path": "control/source_validation_log.csv"
+}

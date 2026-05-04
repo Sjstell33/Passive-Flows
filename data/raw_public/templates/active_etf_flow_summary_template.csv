@@ -1,0 +1,2 @@
+date,source_id,source_name,asset_class,wrapper,strategy_classification,active_net_flow,passive_net_flow,classification_method,source_url,validation_status,demo_data_flag
+2025-01-31,S044,ETFGI active ETF / ETP reports,Equity,ETF,active_etf,,,manual_mapping,PLACEHOLDER_URL,pending_validation,false

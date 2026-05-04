@@ -1,0 +1,2 @@
+year,source_id,source_name,asset_class,active_aum,passive_aum,denominator_label,source_url,extraction_notes,validation_status,demo_data_flag
+2025,S002,ICI Investment Company Fact Book,Equity,,,,fund_industry_total,PLACEHOLDER_URL,PLACEHOLDER_NOTES,pending_validation,false
