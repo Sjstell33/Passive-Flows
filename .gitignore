@@ -1,0 +1,11 @@
+outputs/tables/*
+outputs/figures/*
+outputs/manifests/*
+outputs/run_logs/*
+!outputs/tables/.gitkeep
+!outputs/figures/.gitkeep
+!outputs/manifests/.gitkeep
+!outputs/run_logs/.gitkeep
+
+outputs/whitepaper_handoff/*
+!outputs/whitepaper_handoff/.gitkeep

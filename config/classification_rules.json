@@ -1,0 +1,14 @@
+{
+  "allowed_strategy_classification": [
+    "active",
+    "passive_index",
+    "active_etf",
+    "passive_etf",
+    "smart_beta",
+    "rules_based",
+    "direct_indexing",
+    "closet_index_proxy",
+    "unknown",
+    "ici_active_index_pair"
+  ]
+}

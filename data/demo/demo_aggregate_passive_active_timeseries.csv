@@ -1,0 +1,7 @@
+date,source_id,universe,asset_class,wrapper,strategy_classification,active_aum,passive_aum,active_net_flow,passive_net_flow,active_return,passive_return,denominator_label,demo_data_flag
+2025-01-31,SYN001,US,Equity,Mutual_Fund,active,1000,700,10,20,0.01,0.012,fund_industry_total,true
+2025-02-28,SYN001,US,Equity,Mutual_Fund,passive_index,1015,730,8,22,0.008,0.011,fund_industry_total,true
+2025-03-31,SYN001,US,Equity,Mutual_Fund,active,1020,760,5,25,-0.004,-0.003,fund_industry_total,true
+2025-04-30,SYN001,US,Equity,ETF,passive_etf,1030,790,7,24,0.009,0.010,fund_industry_total,true
+2025-05-31,SYN001,US,Equity,ETF,active_etf,1042,825,6,26,0.005,0.007,fund_industry_total,true
+2025-06-30,SYN001,US,Equity,ETF,smart_beta,1050,860,4,28,0.006,0.008,fund_industry_total,true

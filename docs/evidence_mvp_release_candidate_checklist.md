@@ -1,0 +1,11 @@
+- [ ] make clean-outputs passes
+- [ ] make test passes
+- [ ] make h1h2-demo passes
+- [ ] make h1h2-real-public-fixture passes
+- [ ] make h1h2-real-public fails clearly when manual file is absent
+- [ ] make h1h2-real-public does not use fixture fallback
+- [ ] make h1h2-evidence-package labels unapproved evidence as not_draft_ready
+- [ ] generated outputs remain untracked
+- [ ] manual source file is not tracked
+- [ ] no H3/H4/H5/H6/H7 claims are promoted
+- [ ] no empirical or investment claim is made automatically

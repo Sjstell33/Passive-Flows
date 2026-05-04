@@ -1,0 +1,6 @@
+exhibit_id,exhibit_title,hypothesis_supported,claim_ids_supported,expected_source_ids,allowed_language,prohibited_language,status,demo_allowed
+E01,Passive share by denominator,H1,C001;C003,DEMO_SYNTH_H1_H2,Demo output illustrates the calculation pipeline only.,Do not claim passive share is high based on synthetic data.,demo_only,true
+E02,Active versus indexed AUM,H2,C007,DEMO_SYNTH_H1_H2,Demo output illustrates the calculation pipeline only.,Do not claim passive share is high based on synthetic data.,demo_only,true
+E03,Active/passive organic growth,H2,C008,DEMO_SYNTH_H1_H2,Demo output illustrates the calculation pipeline only.,Do not claim passive share is high based on synthetic data.,demo_only,true
+E04,Rolling passive flow gap,H2,C009,DEMO_SYNTH_H1_H2,Demo output illustrates the calculation pipeline only.,Do not claim passive share is high based on synthetic data.,demo_only,true
+E05,Passive-crowding index prototype,H2,C010,DEMO_SYNTH_H1_H2,Demo output illustrates the calculation pipeline only.,Do not claim passive share is high based on synthetic data.,demo_only,true
